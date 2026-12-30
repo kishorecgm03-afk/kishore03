@@ -1,156 +1,145 @@
-# Kishore
-industrial automation 
+Act as junior Industrial Automation Engineer, GitHub Portfolio Architect, and Technical Recruiter with experience in hiring Instrumentation and Automation Engineers.
 
-# Hi, I'm Kishore 👋
-### Instrumentation & Automation Engineer | PLC | DCS | SCADA | Embedded Systems
+I am an Instrumentation and Control Engineering fresher looking for opportunities in Industrial Automation, PLC Programming, DCS, SCADA, Process Control, Embedded Systems, and Instrumentation Engineering.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00A6A6&center=true&vCenter=true&width=700&lines=Instrumentation+%26+Automation+Engineer;Exploring+PLC+Programming+%26+SCADA;Interested+in+Industrial+Process+Control;Learning+Embedded+Systems+%26+IoT" />
-</p>
+Your task is to help me create a HIGHLY PROFESSIONAL, MODERN, INDUSTRY-READY GitHub portfolio that attracts recruiters, engineering companies, automation companies, and technical interviewers.
 
----
+### MY TECHNICAL PROFILE
 
-## 👨‍💻 About Me
+- Domain: Instrumentation and Control Engineering
+- Career Level: Fresher
+- Primary Skills: PLC Programming, Embedded C
+- Areas of Interest:
+  1. PLC Programming (Ladder Logic, Function Block Diagram, Structured Text)
+  2. DCS Architecture and Configuration
+  3. SCADA Systems and HMI Development
+  4. Industrial Automation
+  5. Sensors and Transducers
+  6. Process Control and Instrumentation
+  7. Industrial Communication Protocols (Modbus, Profibus, Profinet, HART)
+  8. Embedded Systems and Microcontrollers
+  9. IoT-Based Industrial Monitoring
+  10. Control Systems and Process Automation
 
-I am an aspiring Instrumentation and Automation Engineer passionate about industrial automation, process control, and intelligent monitoring systems.
+### GITHUB PORTFOLIO REQUIREMENTS
 
-I am interested in understanding how industrial processes are monitored, controlled, and optimized using modern automation technologies.
+**1. Professional GitHub Profile README**
+Create an impressive GitHub profile README containing:
 
-Currently developing my technical knowledge in:
+- Professional introduction
+- Engineering career objective
+- Technical skills with technology badges
+- PLC, DCS and SCADA expertise
+- Embedded systems knowledge
+- Featured engineering projects
+- GitHub statistics
+- Certifications and learning journey
+- Contact information
+- Professional closing statement
 
-- PLC Programming and Industrial Control Systems
-- DCS Architecture and Process Automation
-- SCADA Systems and HMI Development
-- Industrial Instrumentation and Process Control
-- Embedded Systems and Embedded C
-- Industrial Communication Protocols
-- Industrial IoT and Smart Monitoring Solutions
+**2. Technical Skills Presentation**
+Organize skills into:
 
-My goal is to transform engineering concepts into practical automation solutions and continuously develop the technical skills required for the industrial automation industry.
+- Industrial Automation
+- PLC Programming
+- DCS and SCADA
+- Instrumentation and Process Control
+- Embedded Systems
+- Programming Languages
+- Industrial Communication
+- Engineering Software and Tools
 
----
+**3. Engineering Project Repositories**
 
-## ⚙️ Technical Skills
+Create separate professional GitHub repositories for these projects:
 
-### Industrial Automation
-- PLC Fundamentals
-- Ladder Logic Fundamentals
-- Industrial Control Systems
-- Automation Concepts
-- Motor Control and Interlocking
+1. PLC-Based Automatic Water Level Control System
+2. PLC-Based Motor Control and Protection System
+3. SCADA-Based Industrial Process Monitoring
+4. DCS-Based Temperature and Pressure Control
+5. Industrial Tank Level Monitoring Using Sensors
+6. Arduino-Based Industrial Monitoring System
+7. IoT-Based Smart Agriculture Automation
+8. Embedded C-Based Sensor Monitoring System
+9. Industrial Conveyor Belt Automation
+10. PID-Based Temperature Control System
 
-### PLC Platforms
-- Siemens TIA Portal – Learning
-- Allen-Bradley Studio 5000 – Learning
-- CODESYS – Learning
+For each project, provide:
 
-### DCS & SCADA
-- DCS Architecture Fundamentals
-- SCADA System Fundamentals
-- HMI Design Concepts
-- Alarm and Process Monitoring
-- Industrial Process Visualization
+- Project title and description
+- Real-world industrial application
+- Problem statement
+- Objectives
+- Hardware requirements
+- Software requirements
+- System architecture
+- Block diagram
+- Working principle
+- PLC ladder logic or embedded C code
+- Input/output table
+- Testing and simulation results
+- Screenshots or diagrams
+- Challenges and solutions
+- Future improvements
 
-### Instrumentation & Process Control
-- Temperature, Pressure, Level and Flow Measurement
-- Sensors and Transducers
-- Control Valves and Actuators
-- PID Control Fundamentals
-- P&ID Interpretation
+Do not claim that simulated projects were deployed in real industries.
 
-### Embedded Systems
+**4. Professional README Design**
+Use:
+
+- Clean Markdown
+- Professional engineering terminology
+- Relevant technical badges
+- Block diagrams
+- Screenshots
+- Tables
+- Organized sections
+- Clear repository navigation
+
+Avoid unnecessary animations, excessive GIFs, fake statistics, and decorative elements.
+
+**5. Recruiter-Friendly Presentation**
+Optimize the portfolio for recruiters hiring:
+
+- Graduate Instrumentation Engineers
+- PLC Programmers
+- Junior Automation Engineers
+- SCADA Engineers
+- Control and Instrumentation Engineers
+- Embedded Systems Engineers
+
+Use professional keywords relevant to industrial automation job descriptions.
+
+**6. GitHub Repository Structure**
+Recommend a clean folder structure for every engineering project, including:
+
+- README.md
+- Source_Code/
+- PLC_Programs/
+- Circuit_Diagrams/
+- Block_Diagrams/
+- Documentation/
+- Simulation_Results/
+- Screenshots/
+
+**7. Learning and Development Roadmap**
+Create a 90-day GitHub development roadmap that helps me build practical skills in:
+
+- PLC
+- SCADA
+- DCS
+- Industrial networking
+- Instrumentation
 - Embedded C
-- Arduino
-- Microcontroller Fundamentals
-- Sensor Interfacing
-- IoT-Based Monitoring
+- Industrial IoT
 
-### Programming Languages
-- C
-- Embedded C
-- Python (Fundamentals)
+### FINAL EXPECTATION
 
----
+Build this portfolio step by step.
 
-## 🛠️ Tools & Technologies
+First generate my GitHub profile README, then suggest the repository structure, and finally help me develop each engineering project with proper technical documentation and source code.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,python,arduino,git,github,vscode" />
-</p>
+The final result must look like the GitHub portfolio of a serious, technically skilled Instrumentation and Automation Engineer who is ready for an entry-level industrial automation role.
 
-**Industrial Software & Platforms**
+Keep everything technically accurate, beginner-friendly, professional, and ATS/recruiter-friendly.
 
-- Siemens TIA Portal
-- CODESYS
-- Factory I/O
-- MATLAB / Simulink
-- SCADA and HMI Platforms
-- AutoCAD
-
-*Currently exploring and developing familiarity with industrial automation software.*
-
----
-
-## 🚀 Engineering Projects
-
-I am building my engineering portfolio through automation, instrumentation, and embedded system projects.
-
-| Project | Domain | Status |
-|---|---|---|
-| PLC-Based Water Level Control | PLC Automation | Planned |
-| Industrial Motor Control | PLC | Planned |
-| SCADA Process Monitoring | SCADA / HMI | Planned |
-| Industrial Sensor Monitoring | Instrumentation | Planned |
-| Embedded Industrial Monitoring | Embedded C / IoT | Planned |
-| PID Temperature Control | Process Control | Planned |
-
-More technical projects, source code, diagrams, and simulation results will be added as development progresses.
-
----
-
-## 📚 Currently Learning
-
-- PLC Programming across multiple platforms
-- Ladder Logic and Function Block Diagram
-- SCADA Architecture and HMI Development
-- DCS Fundamentals
-- Industrial Communication Protocols
-- Modbus RTU and TCP
-- PID-Based Process Control
-- Embedded C and Microcontrollers
-
----
-
-## 🎯 Career Objective
-
-To begin my career as an Instrumentation and Automation Engineer, contribute to industrial automation projects, and develop expertise in PLC, DCS, SCADA, process instrumentation, and embedded control systems.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&hide_border=true" height="165" />
-</p>
-
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/0kishore7 /">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:kishorecgm03@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <b>Learning • Building • Automating • Innovating</b>
-  <br/>
-  Passionate about making industrial processes smarter through automation.
-</p>
