@@ -1,4 +1,4 @@
-# kishore03
+# Kishore
 industrial automation 
 
 # Hi, I'm Kishore 👋
@@ -139,10 +139,10 @@ To begin my career as an Instrumentation and Automation Engineer, contribute to 
 ## 🤝 Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+  <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/0kishore7 /">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:kishorecgm03@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
   </a>
 </p>
